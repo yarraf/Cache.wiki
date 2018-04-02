@@ -1,7 +1,7 @@
 ## I- Présentation de Vanden Borre
 Vanden Borre est une entreprise de référence sur le marché belge de l’audio, la tv, le multimédia et l'électroménager.
 Cette société qui est créé par la famille Vanden Borre, son première activité est la vente des chauffages.
-la société est racheté une autre société pareil spécialisé dans la vente des produits électroménager.
+la société a acheté son concurrent Hugo Van Praag 
 
 ## II- Quelques chiffres
 Vanden Borre est une entreprise en pleine croissance. Voici quelques chiffres:
