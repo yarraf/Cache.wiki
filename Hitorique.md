@@ -3,6 +3,8 @@
 Cette société qui est créé par la famille Vanden Borre, son première activité est la vente des chauffages.
 la société a racheté la chaines de magasins d'électroménager belge **Hugo Van Praag** numéro deux sur le marché belge  
 
+***
+
 ## II- Quelques chiffres
 Vanden Borre est une entreprise en pleine croissance. Voici quelques chiffres:
   * 72 magasins dans toute la Belgique
